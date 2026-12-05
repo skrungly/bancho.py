@@ -475,3 +475,6 @@ create index users_country_index
 # v5.2.2
 create index scores_fetch_leaderboard_generic_index
 	on scores (map_md5, status, mode);
+
+# v5.2.2.3
+alter table scores add pinned int default 0 not null;
